@@ -1,0 +1,11 @@
+<resources>
+
+    <string name="app_name">Business Card</string>
+    <string name="developer_name">Abdel-Aziz Nouicer</string>
+    <string name="developer_caracteristic">Android Developer Extraordinare</string>
+
+    <string name="android_logo_description">Android Logo</string>
+    <string name="phone_number">24 694 740</string>
+    <string name="email_address">abdelaziznouicer@gmail.com</string>
+    <string name="social_media">AndroidDev</string>
+</resources>
